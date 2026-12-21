@@ -1,0 +1,14 @@
+# Data, trained models and results (recreated by the notebooks)
+workdir/
+data/
+*.npz
+*.npy
+*.pth
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# IDE and OS
+.idea/
+.DS_Store

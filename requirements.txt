@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+pillow
+torch
+torchvision
+jupyterlab
+occlusion-patches @ git+https://github.com/supersofochka/occlusion-patches.git
